@@ -1,0 +1,31 @@
+TECHHELP SOLUTIONS — POLÍTICA DE REEMBOLSO
+
+1. CONDIÇÕES GERAIS
+Esta Política de Reembolso estabelece as regras para solicitação, análise e processamento de reembolsos dos serviços contratados junto à TechHelp Solutions, inscrita no CNPJ 12.345.678/0001-90.
+
+2. PRAZO PARA SOLICITAÇÃO
+O cliente pode solicitar reembolso em até 7 dias corridos após a contratação do serviço, conforme o Código de Defesa do Consumidor (Art. 49). Após este período, o reembolso está sujeito à análise técnica e contratual.
+
+3. MOTIVOS ACEITOS PARA REEMBOLSO
+São aceitos como motivo de reembolso: falha técnica não resolvida dentro do SLA contratual, interrupção de serviço por mais de 24 horas consecutivas sem comunicação prévia, cobrança indevida, erro de faturamento, e cancelamento dentro do prazo de 7 dias.
+
+4. MOTIVOS NÃO ACEITOS PARA REEMBOLSO
+Não são aceitos como motivo de reembolso: problemas causados por infraestrutura de terceiros (ex: provedor de internet do cliente), alterações de escopo solicitadas pelo cliente, desistência após 7 dias para contratos mensais, e serviços já executados como visitas técnicas, treinamentos e consultorias.
+
+5. PROCESSO DE SOLICITAÇÃO
+Para solicitar reembolso, o cliente deve enviar e-mail para financeiro@techhelp.com.br com o assunto "Solicitação de Reembolso", informando: número do contrato, valor a ser reembolsado, motivo detalhado, e dados bancários para depósito.
+
+6. PRAZO DE ANÁLISE
+A TechHelp Solutions tem até 5 dias úteis para analisar a solicitação de reembolso e comunicar a decisão ao cliente. Em casos complexos que exigem investigação técnica, o prazo pode ser estendido em até 5 dias úteis adicionais, com comunicação ao cliente.
+
+7. PRAZO DE PROCESSAMENTO
+Após aprovação, o reembolso é processado em até 10 dias úteis. O reembolso é realizado via transferência bancária ou PIX para a conta do titular do contrato. Reembolsos em cartão de crédito seguem o prazo da operadora (até 2 faturas).
+
+8. REEMBOLSO PARCIAL
+Em casos onde parte do serviço foi utilizada, o reembolso será proporcional ao período não utilizado. Para contratos mensais, o cálculo é feito por dia proporcional. Para contratos anuais, o cálculo é feito por mês proporcional, com desconto de 10% referente a custos administrativos.
+
+9. REEMBOLSO DE CHAMADOS EXTRAS
+Chamados extras cobrados além do pacote mensal do plano Standard são reembolsáveis integralmente se o chamado não foi resolvido ou se houve erro de cobrança. A solicitação deve ser feita em até 30 dias após o faturamento.
+
+10. DAS DISPOSIÇÕES FINAIS
+Casos não previstos nesta política serão analisados individualmente pelo departamento financeiro e jurídico da TechHelp Solutions. A decisão final será comunicada por escrito ao cliente em até 10 dias úteis. Em caso de discordância, o cliente pode recorrer à ouvidoria@techhelp.com.br.

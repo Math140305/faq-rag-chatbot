@@ -1,0 +1,31 @@
+TECHHELP SOLUTIONS — TERMOS DE SERVIÇO
+
+1. DAS PARTES
+Estes Termos de Serviço regem a relação entre a TechHelp Solutions, inscrita no CNPJ 12.345.678/0001-90, com sede em São Paulo/SP, doravante denominada "PRESTADORA", e a pessoa jurídica que contrata os serviços, doravante denominada "CONTRATANTE".
+
+2. OBJETO DO CONTRATO
+A PRESTADORA fornece serviços de suporte técnico de TI, helpdesk, infraestrutura de redes, suporte remoto, consultoria em segurança da informação e licenciamento de software, conforme plano contratado e descunto na proposta comercial aceita pela CONTRATANTE.
+
+3. VIGÊNCIA E RENOVAÇÃO
+O contrato tem vigência mínima de 12 meses a partir da data de ativação dos serviços. Após este período, é renovado automaticamente por prazo indeterminado. Qualquer das partes pode solicitar cancelamento com 30 dias de antecedência ao vencimento. Contratos mensais (sem fidelidade) podem ser cancelados a qualquer momento com 30 dias de antecedência.
+
+4. OBRIGAÇÕES DA PRESTADORA
+A PRESTADORA compromete-se a: prover os serviços conforme SLA definido no plano contratado, manter equipe técnica qualificada, garantir confidencialidade dos dados acessados, prover relatórios de atendimento, e comunicar previamente qualquer interrupção programada de serviço com no mínimo 48 horas de antecedência.
+
+5. OBRIGAÇÕES DA CONTRATANTE
+A CONTRATANTE compromete-se a: fornecer acesso adequado aos sistemas e infraestrutura, nomear um responsável técnico como interlocutor, manter os pagamentos em dia, fornecer documentação de ambiente quando solicitado, autorizar acessos remotos, e comunicar mudanças de infraestrutura que possam impactar o serviço.
+
+6. SLA E INDENIZAÇÃO
+O SLA de resposta está definido conforme prioridade: P1 (30 minutos), P2 (2 horas), P3 (8 horas úteis). Em caso de descumprimento de SLA por falha da PRESTADORA, a CONTRATANTE tem direito a crédito de horas técnicas equivalentes ao tempo de descumprimento. O crédito é aplicado na fatura seguinte. A PRESTADORA não se responsabiliza por atrasos causados por indisponibilidade da infraestrutura da CONTRATANTE.
+
+7. CONFIDENCIALIDADE
+Ambas as partes comprometem-se a manter sigilo sobre todas as informações acessadas durante a prestação dos serviços. Esta obrigação persiste por 5 anos após o término do contrato. O descumprimento pode resultar em indenização por perdas e danos comprovados.
+
+8. PROTEÇÃO DE DADOS (LGPD)
+A PRESTADORA atua como operadora de dados conforme a Lei nº 13.709/2018 (LGPD). Os dados acessados são utilizados exclusivamente para a prestação dos serviços. A PRESTADORA implementa medidas de segurança técnicas e organizacionais, incluindo criptografia em trânsito (TLS 1.2+) e em repouso (AES-256), controle de acesso baseado em função, e logs de auditoria. Incidentes de segurança são comunicados à CONTRATANTE em até 48 horas.
+
+9. LIMITAÇÃO DE RESPONSABILIDADE
+A PRESTADORA não se responsabiliza por: danos decorrentes de falhas na infraestrutura de terceiros, perda de dados não cobertos pelo serviço de backup contratado, interrupções causadas por força maior, ataques cibernéticos decorrentes de vulnerabilidades não identificadas em auditoria, e decisões tomadas pela CONTRATANTE com base em relatórios fornecidos. A responsabilidade máxima da PRESTADORA é limitada ao valor dos serviços faturados nos últimos 3 meses.
+
+10. FORO
+Fica eleito o foro da Comarca de São Paulo/SP para dirimir quaisquer controvérsias decorrentes destes Termos de Serviço.

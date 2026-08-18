@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "2026-08-14T15:43:29.660607",
+    "question": "\"Qual o prazo para reembolso?\"",
+    "answer": "O prazo de processamento do reembolso é de até 10 dias úteis após a aprovação. No entanto, se o reembolso for realizado via cartão de crédito, o prazo pode variar de acordo com a operadora, podendo levar até 2 faturas. Já para transferência bancária ou PIX, o prazo é de até 10 dias úteis.",
+    "feedback": "positive"
+  },
+  {
+    "timestamp": "2026-08-14T15:43:33.411681",
+    "question": "\"Como solicito acesso à VPN?\"",
+    "answer": "Para solicitar acesso à VPN, você deve abrir um chamado no portal do cliente, selecionando a categoria \"Acesso VPN\" e anexar a autorização do seu gestor direto. Em seguida, o time de infraestrutura processará a solicitação em até 24 horas úteis e enviará as credenciais e instruções de configuração por e-mail.",
+    "feedback": "positive"
+  },
+  {
+    "timestamp": "2026-08-14T15:56:45.114516",
+    "question": "Quanto custa o plano Premium?",
+    "answer": "Não possuo essa informação. O contexto fornecido descreve o que está incluso no plano Premium, mas não menciona o custo.",
+    "feedback": "negative"
+  },
+  {
+    "timestamp": "2026-08-14T16:25:33.047416",
+    "question": "Quanto custa o plano Premium?",
+    "answer": "O plano Premium custa R$ 4.500,00 por mês.",
+    "feedback": "positive"
+  }
+]

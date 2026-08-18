@@ -1,0 +1,55 @@
+TECHHELP SOLUTIONS — PROCEDIMENTO DE ESCALONAMENTO DE CHAMADOS
+
+1. OBJETIVO
+Este documento define o fluxo de escalonamento de chamados técnicos, garantindo que problemas sejam resolvidos no nível adequado e dentro do SLA contratado.
+
+2. NÍVEIS DE SUPORTE
+
+2.1 NÍVEL 1 (L1) — HELP DESK
+Responsável por: reset de senhas, configuração de e-mail, acesso a sistemas, dúvidas operacionais, triagem de chamados, e problemas de baixa complexidade.
+Tempo alvo de resolução: 30 minutos.
+Se não resolver em 30 minutos → escala para L2.
+
+2.2 NÍVEL 2 (L2) — SUPORTE TÉCNICO
+Responsável por: problemas de rede, configuração de servidores, diagnóstico avançado, suporte a aplicações corporativas, configuração de VPN, e problemas de média complexidade.
+Tempo alvo de resolução: 4 horas.
+Se não resolver em 4 horas → escala para L3.
+
+2.3 NÍVEL 3 (L3) — ENGENHARIA ESPECIALIZADA
+Responsável por: arquitetura de sistemas, segurança da informação, integrações complexas, recuperação de desastres, problemas de alta complexidade, e root cause analysis (RCA).
+Tempo alvo de resolução: 8 horas úteis (Standard) ou 4 horas (Premium).
+Se não resolver → aciona coordenador técnico.
+
+3. CRITÉRIOS DE ESCALONAMENTO AUTOMÁTICO
+Um chamado é escalado automaticamente quando:
+- Excede o SLA de resposta sem interação do técnico
+- O técnico L1 tentou 3 soluções sem sucesso
+- O problema afeta mais de 10 usuários simultaneamente
+- Há risco de perda de dados
+- O cliente solicita escalonamento formal via portal
+
+4. ESCALONAMENTO GERENCIAL
+Se um chamado P1 não for resolvido em 2 horas, o sistema notifica automaticamente o coordenador de suporte. Se não for resolvido em 4 horas, o diretor de operações é notificado. Clientes Premium recebem atualização de status a cada 30 minutos em chamados P1.
+
+5. COMUNICAÇÃO DURANTE O ESCALONAMENTO
+- L1 para L2: o chamado é transferido com notas técnicas do diagnóstico inicial.
+- L2 para L3: o chamado inclui diagnóstico detalhado, ações tomadas e logs coletados.
+- O cliente é notificado por e-mail a cada transferência de nível, com o nome do novo técnico responsável.
+- Em chamados P1, o cliente recebe ligação telefônica além do e-mail.
+
+6. FEEDBACK PÓS-RESOLUÇÃO
+Após o fechamento do chamado, o cliente recebe um e-mail com link de avaliação (1 a 5 estrelas) e campo de comentário. Avaliações abaixo de 3 estrelas geram notificação automática ao coordenador de suporte para revisão interna.
+
+7. REABERTURA DE CHAMADOS
+Um chamado resolvido pode ser reaberto em até 72 horas se o problema persistir. Após 72 horas, é necessário abrir um novo chamado (pode referenciar o número do chamado anterior). Chamados reabertos mantêm a mesma prioridade original e são direcionados ao último técnico que atuou.
+
+8. MATRIZ DE PRIORIDADE
+| Impacto \ Urgência | Alta | Média | Baixa |
+|---|---|---|---|
+| Alto (toda empresa) | P1 | P1 | P2 |
+| Médio (um departamento) | P1 | P2 | P3 |
+| Baixo (um usuário) | P2 | P3 | P3 |
+
+P1 — Resposta em 30 min, resolução em 2h (Premium) ou 4h (Standard)
+P2 — Resposta em 2h, resolução em 8h úteis
+P3 — Resposta em 8h úteis, resolução em 24h úteis

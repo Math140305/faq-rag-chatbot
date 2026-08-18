@@ -1,0 +1,9 @@
+langchain>=0.2.0
+langchain-openai
+langchain-community
+langchain-groq
+sentence-transformers
+chromadb
+streamlit
+python-dotenv
+pypdf

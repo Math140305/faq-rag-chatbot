@@ -1,0 +1,64 @@
+TECHHELP SOLUTIONS — GUIA DE ONBOARDING PARA NOVOS CLIENTES
+
+1. INTRODUÇÃO
+Este guia descreve o processo de onboarding para novos clientes da TechHelp Solutions, desde a assinatura do contrato até a ativação completa dos serviços.
+
+2. CRONOGRAMA DE ONBOARDING
+O processo de onboarding tem duração média de 10 dias úteis e é dividido em 5 fases:
+
+Fase 1 (Dia 1-2): Coleta de informações e documentação
+Fase 2 (Dia 3-4): Configuração técnica do ambiente
+Fase 3 (Dia 5-6): Integração com sistemas do cliente
+Fase 4 (Dia 7-8): Treinamento da equipe
+Fase 5 (Dia 9-10): Testes, ajustes e go-live
+
+3. FASE 1 — COLETA DE INFORMAÇÕES
+O gerente de conta envia um formulário de onboarding com os seguintes dados:
+- Lista de usuários que terão acesso ao portal (nome, e-mail, cargo, perfil)
+- Infraestrutura atual (servidores, redes, sistemas em uso)
+- Pontos de contato técnico e administrativo
+- Documentação técnica existente (topologia de rede, inventário de ativos)
+- Políticas internas de TI que devem ser respeitadas
+
+4. FASE 2 — CONFIGURAÇÃO TÉCNICA
+A TechHelp realiza:
+- Criação da conta no portal do cliente
+- Cadastro de usuários e definição de perfis
+- Configuração de SLA conforme plano contratado
+- Instalação de agentes de monitoramento (para clientes Premium e Enterprise)
+- Configuração de integrações (Teams, Slack, Jira — se aplicável)
+- Definição de canais de comunicação (e-mail, telefone, portal)
+
+5. FASE 3 — INTEGRAÇÃO COM SISTEMAS
+- Configuração de acesso VPN para a equipe TechHelp
+- Integração com Active Directory ou LDAP (se aplicável)
+- Configuração de coleta de logs e alertas
+- Mapeamento de ativos de TI do cliente
+- Definição de processos de escalonamento personalizados
+
+6. FASE 4 — TREINAMENTO
+O treinamento de onboarding tem duração de 2 horas e cobre:
+- Como abrir e acompanhar chamados no portal
+- Definição correta de prioridade (P1, P2, P3)
+- Como usar o suporte remoto (TeamViewer)
+- Como interpretar relatórios e dashboards
+- Procedimentos em caso de incidente crítico
+- Canal de comunicação e horários de atendimento
+
+O treinamento é presencial para clientes na região metropolitana de SP, RJ ou BH, e online para demais localidades. A gravação da sessão fica disponível no portal do cliente por 12 meses.
+
+7. FASE 5 — TESTES E GO-LIVE
+- Teste de abertura de chamado de cada prioridade
+- Validação de notificações por e-mail
+- Teste de suporte remoto
+- Validação de relatórios
+-
+
+8. DOCUMENTAÇÃO ENTREGUE
+Após a conclusão do onboarding, o cliente recebe:
+- Manual do portal do cliente (PDF)
+- Guia de abertura de chamados (PDF)
+- Documentação técnica do ambiente configurado
+- Acordo de Nível de Serviço (SLA) assinado
+- Acesso à base de conhecimento no portal
+- Certificado de conclusão do onboarding

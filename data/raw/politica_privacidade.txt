@@ -1,0 +1,37 @@
+TECHHELP SOLUTIONS — POLÍTICA DE PRIVACIDADE
+
+1. INTRODUÇÃO
+A TechHelp Solutions, inscrita no CNPJ 12.345.678/0001-90, respeita a privacidade e a proteção de dados pessoais de seus clientes, usuários e colaboradores. Esta Política está em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD).
+
+2. DADOS COLETADOS
+Coletamos os seguintes dados: nome completo, e-mail corporativo, telefone de contato, cargo e departamento, dados de acesso e autenticação (logs de login, IP, dispositivo), dados de infraestrutura acessados durante suporte remoto, e dados de faturamento (CNPJ, endereço fiscal, dados bancários para reembolso).
+
+3. FINALIDADE DO TRATAMENTO
+Os dados são utilizados para: prestação dos serviços de suporte técnico contratados, comunicação sobre chamados e atualizações, faturamento e cobrança, cumprimento de obrigações legais e regulatórias, auditoria interna, melhoria contínua dos serviços, e prevenção a fraudes.
+
+4. BASE LEGAL
+O tratamento de dados pessoais é fundamentado nas seguintes bases legais: execução de contrato (Art. 7º, V da LGPD) para dados necessários à prestação dos serviços, cumprimento de obrigação legal (Art. 7º, II) para dados fiscais e contábeis, e consentimento (Art. 8º) para dados opcionais como perfil de notificações e preferências de comunicação.
+
+5. COMPARTILHAMENTO DE DADOS
+A TechHelp Solutions não vende, aluga ou comercializa dados pessoais. Os dados podem ser compartilhados com: prestadores de serviço que apoiam nossa operação (ex: ferramentas de suporte remoto, provedores de e-mail, data centers), todos sujeitos a acordos de confidencialidade. Compartilhamos dados com autoridades competentes quando determinado por ordem judicial.
+
+6. TRANSFERÊNCIA INTERNACIONAL
+Priorizamos data centers localizados no Brasil. Eventual transferência internacional de dados ocorre apenas para uso de ferramentas específicas (ex: TeamViewer, serviços de e-mail) e é realizada em conformidade com os requisitos da LGPD, utilizando cláusulas contratuais padrão e mecanismos de salvaguarda adequados.
+
+7. SEGURANÇA DOS DADOS
+Implementamos medidas técnicas e organizacionais: criptografia AES-256 para dados em repouso, TLS 1.2+ para dados em trânsito, autenticação multifator (MFA) para acesso a sistemas internos, controle de acesso baseado em função (RBAC), firewall de aplicação web (WAF), monitoramento de segurança 24/7 com SIEM, e backups diários com retenção de 90 dias. Realizamos testes de penetração anuais e auditorias de segurança trimestrais.
+
+8. RETENÇÃO E ELIMINAÇÃO
+Dados de chamados técnicos são retidos por 24 meses após o encerramento do contrato. Logs de auditoria são mantidos por 12 meses. Dados financeiros são retidos por 5 anos conforme exigência fiscal. Após o prazo de retenção, os dados são eliminados de forma segura e irrecuperável. O cliente pode solicitar a eliminação antecipada de dados não sujeitos a obrigação legal de retenção.
+
+9. DIREITOS DO TITULAR
+O titular dos dados tem direito a: confirmação da existência de tratamento, acesso aos dados, correção de dados incompletos ou inexatos, anonimização, bloqueio, eliminação de dados desnecessários, portabilidade dos dados, informações sobre compartilhamento, e revogação do consentimento. Para exercer seus direitos, envie e-mail para dpo@techhelp.com.br.
+
+10. ENCARREGADO DE DADOS (DPO)
+O Encarregado de Proteção de Dados da TechHelp Solutions pode ser contatado pelo e-mail dpo@techhelp.com.br ou pelo telefone 0800-123-4567, das 9h às 18h, de segunda a sexta-feira.
+
+11. COOKIES E TECNOLOGIAS SIMILARES
+O portal do cliente utiliza cookies essenciais para autenticação e funcionamento da plataforma. Não utilizamos cookies de rastreamento publicitário de terceiros. O usuário pode gerenciar preferências de cookies nas configurações do navegador.
+
+12. ALTERAÇÕES DESTA POLÍTICA
+Esta Política pode ser atualizada periodicamente. Alterações significativas são comunicadas aos clientes por e-mail com 30 dias de antecedência. A versão atualizada é publicada no portal do cliente. A data da última atualização consta no rodapé do documento.

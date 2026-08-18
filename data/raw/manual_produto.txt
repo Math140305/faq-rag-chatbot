@@ -1,0 +1,47 @@
+TECHHELP SOLUTIONS — MANUAL DO PRODUTO: PORTAL DO CLIENTE v3.2
+
+1. INTRODUÇÃO
+O Portal do Cliente TechHelp é a plataforma web onde clientes gerenciam chamados, acompanham SLAs, acessam relatórios e gerenciam seu contrato de suporte. Este manual descreve as funcionalidades da versão 3.2.
+
+2. ACESSO AO PORTAL
+Para acessar o portal, acesse portal.techhelp.com.br no navegador. Use seu e-mail corporativo e senha cadastrados. O portal é compatível com Chrome, Firefox, Edge e Safari (versões atualizadas). Não há suporte para Internet Explorer.
+
+3. PRIMEIRO ACESSO
+No primeiro acesso, o administrador da conta recebe um e-mail com credenciais temporárias. Ao fazer login pela primeira vez, o sistema solicita a troca da senha. A nova senha deve ter no mínimo 8 caracteres, incluindo uma letra maiúscula, um número e um caractere especial.
+
+4. ABRINDO UM CHAMADO
+Para abrir um chamado: clique em "Novo Chamado" no menu lateral. Preencha os campos obrigatórios: Título (descrição resumida do problema), Categoria (Helpdesk, Infraestrutura, VPN, Segurança, Visita Técnica), Prioridade (Alta, Média, Baixa), Descrição detalhada do problema, e Anexos (opcional, até 25MB por arquivo).
+
+5. DEFINIÇÃO DE PRIORIDADE
+A prioridade Alta (P1) deve ser usada quando há paralisação total de operação, indisponibilidade de servidor crítico, ou queda de rede que afeta toda a empresa. Prioridade Média (P2) para degradação de serviço, lentidão significativa, ou indisponibilidade de sistema não crítico. Prioridade Baixa (P3) para solicitações de configuração, dúvidas, e melhorias.
+
+6. ACOMPANHANDO CHAMADOS
+Na seção "Meus Chamados", você visualiza todos os chamados abertos e finalizados. É possível filtrar por status (Aberto, Em Andamento, Aguardando Cliente, Resolvido, Fechado), por data, e por prioridade. Clique em um chamado para ver o histórico de interações, anexos e notas técnicas.
+
+7. STATUS DOS CHAMADOS
+- Aberto: chamado registrado, aguardando triagem.
+- Em Andamento: técnico está trabalhando na resolução.
+- Aguardando Cliente: técnica precisa de informação ou ação do cliente para continuar.
+- Resolvido: solução aplicada, aguardando confirmação do cliente.
+- Fechado: chamado finalizado e confirmado pelo cliente.
+
+8. DASHBOARD E RELATÓRIOS
+O Dashboard exibe métricas de suporte: total de chamados no mês, tempo médio de resolução, percentual de SLA cumprido, e distribuição por categoria. Relatórios detalhados podem ser exportados em PDF ou Excel na seção "Relatórios". Clientes Premium têm acesso a relatórios semanais automáticos.
+
+9. GESTÃO DE USUÁRIOS
+O administrador da conta pode adicionar, remover e gerenciar permissões de usuários na seção "Usuários". Existem três perfis: Administrador (acesso total, incluindo gestão de contrato e faturamento), Solicitante (pode abrir e acompanhar chamados), e Visualizador (apenas consulta de relatórios e chamados).
+
+10. NOTIFICAÇÕES
+O portal envia notificações por e-mail a cada atualização de chamado. O usuário pode configurar preferências de notificação na seção "Minhas Preferências", escolhendo receber alertas por e-mail, via integração com Microsoft Teams ou Slack. Notificações de P1 são enviadas por padrão para todos os administradores da conta.
+
+11. CONTRATOS E FATURAMENTO
+Na seção "Meu Contrato", o cliente visualiza o plano atual, data de renovação, chamados inclusos e consumidos (plano Standard), e histórico de faturas. Faturas podem ser baixadas em PDF. A alteração de plano é feita nesta seção e entra em vigor no ciclo seguinte.
+
+12. SEGURANÇA E AUDITORIA
+O portal registra logs de auditoria de todas as ações realizadas, incluindo login, abertura de chamados, alterações de contrato e gestão de usuários. Os logs são mantidos por 12 meses e podem ser solicitados para auditoria interna do cliente mediante chamado.
+
+13. INTEGRAÇÕES
+O portal oferece integração com Microsoft Teams, Slack, Jira, e ServiceNow. As integrações são configuradas na seção "Integrações" por meio de API keys. O guia de configuração de cada integração está disponível na base de conhecimento do portal.
+
+14. SUPORTE AO PORTAL
+Para dúvidas sobre o uso do portal, acesse a base de conhecimento na seção "Ajuda". Se não encontrar a resposta, abra um chamado com categoria "Suporte ao Portal" ou ligue para 0800-123-4567. Problemas de acesso ao portal são tratados como prioridade P1 independentemente do plano contratado.

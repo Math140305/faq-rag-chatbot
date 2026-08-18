@@ -1,0 +1,107 @@
+TECHHELP SOLUTIONS — POLÍTICA DE BACKUP E RECUPERAÇÃO DE DESASTRES
+
+1. OBJETIVO
+Esta política define as diretrizes para backup, retenção, recuperação e continuidade de negócio dos dados dos clientes atendidos pela TechHelp Solutions.
+
+2. ESCOPO
+Aplica-se a todos os dados sob gestão da TechHelp Solutions, incluindo: bases de dados, arquivos de sistema, configurações de rede, máquinas virtuais, e dados de aplicação hospedados em infraestrutura gerenciada.
+
+3. ESTRATÉGIA DE BACKUP (REGRA 3-2-1)
+A TechHelp segue a regra 3-2-1 para backups:
+- 3 cópias dos dados (produção + 2 backups)
+- 2 mídias diferentes (storage local + cloud)
+- 1 cópia offsite (data center secundário em outra região)
+
+4. FREQUÊNCIA E TIPOS DE BACKUP
+
+4.1 BACKUP DIÁRIO INCREMENTAL
+Executado todos os dias às 02:00. Registra apenas as alterações desde o último backup. Tempo médio de execução: 1 a 3 horas (depende do volume de dados). Janela de manutenção: nenhuma interrupção necessária.
+
+4.2 BACKUP SEMANAL COMPLETO
+Executado todo domingo às 01:00. Cópia integral de todos os dados. Tempo médio: 4 a 12 horas. Pode haver degradação de performance durante a execução. Clientes Premium são notificados 48h antes.
+
+4.3 BACKUP MENSAL (SNAPSHOT)
+Executado no primeiro dia de cada mês. Snapshot completo do ambiente para fins de auditoria e arquivamento. Armazenado em mídia separada com retenção estendida.
+
+5. RETENÇÃO DE BACKUPS
+- Plano Standard: 30 dias de retenção (backups diários e semanais)
+- Plano Premium: 90 dias de retenção (backups diários, semanais e mensais)
+- Plano Enterprise: 180 dias de retenção + snapshot anual arquivado por 5 anos
+- Backups mensais (todos os planos): mantidos por 12 meses
+
+6. ARMAZENAMENTO E SEGURANÇA
+- Data centers localizados no Brasil (São Paulo e Rio de Janeiro)
+- Criptografia AES-256 em repouso
+- Transferência via canal seguro TLS 1.2+
+- Acesso aos backups restrito a equipe L3 e coordenador de operações
+- Logs de acesso e restauração mantidos por 24 meses
+- Testes de integridade de backup executados semanalmente (automatizados)
+
+7. RECUPERAÇÃO DE DADOS (RTO E RPO)
+
+7.1 RPO (RECOVERY POINT OBJECTIVE)
+Tempo máximo de perda de dados aceitável:
+- Plano Standard: até 24 horas (último backup incremental)
+- Plano Premium: até 4 horas (último backup incremental)
+- Plano Enterprise: até 1 hora (replicação contínua)
+
+7.2 RTO (RECOVERY TIME OBJECTIVE)
+Tempo máximo para restauração completa:
+- Plano Standard: 8 horas úteis
+- Plano Premium: 4 horas
+- Plano Enterprise: 1 hora (com failover automático)
+
+8. PROCESSO DE RECUPERAÇÃO
+Para solicitar recuperação de dados:
+1. Abra um chamado no portal selecionando categoria "Recuperação de Dados"
+2. Informe: tipo de dado, período a recuperar, justificativa, e impacto no negócio
+3. O time L3 valida a solicitação e confirma a disponibilidade do backup
+4. A recuperação é executada em ambiente de teste antes da produção
+5. O cliente valida os dados recuperados
+6. Os dados são promovidos para produção após aprovação
+
+Tempo de processamento da solicitação: até 4 horas úteis (Standard) ou 1 hora (Premium/Enterprise).
+
+9. PLANO DE RECUPERAÇÃO DE DESASTRES (DR)
+
+9.1 CENÁRIO DE FALHA DE SERVIDOR
+- Detecção automática via monitoramento (Premium/Enterprise)
+- Acionamento do plano em até 15 minutos
+- Restauração em servidor de contingência
+- Validação de integridade
+- Retorno ao normal: conforme RTO do plano
+
+9.2 CENÁRIO DE FALHA DE DATA CENTER
+- Failover para data center secundário (apenas Enterprise)
+- Tempo de failover: até 1 hora
+- Dados sincronizados via replicação assíncrona (Enterprise)
+- Clientes Standard e Premium: recuperação via backup em novo data center, conforme RTO
+
+9.3 RANSOMWARE
+- Isolamento imediato da máquina contaminada
+- Análise forense para identificar vetor de infecção
+- Restauração a partir do backup mais recente não comprometido
+- Verificação de integridade antes do retorno à produção
+- Notificação ao cliente em até 48 horas (conforme LGPD)
+- Relatório pós-incidente em 10 dias úteis
+
+10. TESTES DE RECUPERAÇÃO
+- Clientes Premium: teste de recuperação trimestral (1 cenário)
+- Clientes Enterprise: teste mensal (cenário rotativo)
+- Clientes Standard: teste anual
+- O resultado do teste é documentado e compartilhado com o cliente
+- Falhas no teste geram plano de correção em até 15 dias
+
+11. RESPONSABILIDADES DO CLIENTE
+- Manter inventário de dados atualizado (o que precisa de backup)
+- Informar mudanças de infraestrutura que afetem o backup
+- Validar relatórios mensais de backup
+- Solicitar ajustes de política de retenção quando necessário
+- Reportar falhas de recuperação imediatamente
+
+12. EXCLUSÕES
+A TechHelp Solutions não se responsabiliza por:
+- Perda de dados em máquinas não incluídas no escopo de backup
+- Dados armazenados em serviços de terceiros não gerenciados pela TechHelp (ex: Google Drive pessoal, Dropbox)
+- Falhas de backup causadas por infraestrutura indisponível do cliente
+- Perda de dados não coberta pelo RPO do plano contratado

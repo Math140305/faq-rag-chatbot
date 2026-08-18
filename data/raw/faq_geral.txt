@@ -1,0 +1,61 @@
+TECHHELP SOLUTIONS — FAQ (PERGUNTAS FREQUENTES)
+
+1. O que é a TechHelp Solutions?
+A TechHelp Solutions é uma empresa de suporte técnico de TI fundada em 2015, especializada em helpdesk, infraestrutura de redes, suporte remoto e consultoria em tecnologia para pequenas e médias empresas.
+
+2. Quais serviços a TechHelp Solutions oferece?
+Oferecemos cinco serviços principais: Suporte Técnico Helpdesk (Níveis 1, 2 e 3), Gerenciamento de Infraestrutura de Redes, Suporte Remoto e Acesso VPN, Consultoria em Segurança da Informação, e Licenciamento de Software.
+
+3. Como abro um chamado técnico?
+Você pode abrir um chamado de três formas: pelo portal do cliente em portal.techhelp.com.br, enviando e-mail para suporte@techhelp.com.br, ou ligando para 0800-123-4567. O horário de atendimento do helpdesk é das 8h às 20h, de segunda a sexta-feira.
+
+4. Qual o tempo médio de resposta de um chamado?
+Chamados de prioridade Alta (P1) têm resposta em até 30 minutos. Prioridade Média (P2) em até 2 horas. Prioridade Baixa (P3) em até 8 horas úteis. O SLA é contado a partir do momento em que o chamado é registrado no sistema.
+
+5. Quais níveis de suporte existem?
+O Nível 1 (L1) resolve problemas básicos como reset de senha, configuração de e-mail e acesso a sistemas. O Nível 2 (L2) trata problemas de rede, servidores e configurações avançadas. O Nível 3 (L3) é responsável por problemas complexos que envolvem arquitetura, segurança e integrações.
+
+6. Como solicito acesso à VPN?
+Para solicitar acesso VPN, abra um chamado no portal do cliente selecionando a categoria "Acesso VPN". Anexe a autorização do seu gestor direto. O time de infraestrutura processa a solicitação em até 24 horas úteis e envia as credenciais e instruções de configuração por e-mail.
+
+7. A TechHelp Solutions atende fora do horário comercial?
+Sim, oferecemos suporte 24/7 para clientes com contrato de Suporte Premium. Para clientes com contrato Standard, o atendimento é de segunda a sexta, das 8h às 20h. Plantões de fim de semana estão disponíveis mediante contratação adicional.
+
+8. Como faço para trocar de plano?
+A troca de plano pode ser solicitada a qualquer momento pelo portal do cliente na seção "Meu Contrato" ou via e-mail para comercial@techhelp.com.br. A mudança entra em vigor no ciclo de faturamento seguinte. Não há taxa de migração entre planos Standard e Premium.
+
+9. Quais formas de pagamento são aceitas?
+Aceitamos boleto bancário, cartão de crédito (Visa, Mastercard, Elo, Amex) e transferência via PIX. Para contratos anuais, oferecemos desconto de 10% no valor total. O pagamento via boleto tem vencimento 5 dias após a emissão.
+
+10. Como funciona o suporte remoto?
+O suporte remoto é realizado através da ferramenta TeamViewer Enterprise. Após autorização do usuário, o técnico acessa a máquina remotamente para diagnóstico e resolução. Todo acesso é registrado em log com timestamp, duração e descrição da intervenção. O usuário pode encerrar a sessão a qualquer momento.
+
+11. Posso cancelar meu contrato a qualquer momento?
+Sim. O cancelamento pode ser solicitado com 30 dias de antecedência através do portal do cliente ou e-mail para cancelamento@techhelp.com.br. Contratos mensais podem ser cancelados sem multa. Contratos anuais com cancelamento antecipado podem ter multa proporcional ao tempo restante, conforme os Termos de Serviço.
+
+12. A TechHelp Solutions fornece treinamento para equipes?
+Sim, oferecemos treinamentos personalizados em segurança da informação, uso de ferramentas corporativas, boas práticas de TI, e procedimentos de backup. Os treinamentos podem ser presenciais ou online e são orçados separadamente do contrato de suporte.
+
+13. O que está incluso no plano Standard?
+O plano Standard inclui: suporte helpdesk L1 e L2 (8h às 20h, seg a sex), monitoramento de infraestrutura básico, 10 chamados mensais inclusos, acesso ao portal do cliente, e relatório mensal de atendimentos. Chamados adicionais são cobrados à parte conforme tabela de horas técnicas.
+
+14. O que está incluso no plano Premium?
+O plano Premium inclui: suporte helpdesk L1, L2 e L3 (24/7), monitoramento avançado de infraestrutura com alertas em tempo real, chamados ilimitados, consultoria mensal de segurança (4 horas), gerenciamento de backups, acesso a engenheiro dedicado, e relatórios semanais de performance.
+
+15. Vocês atendem empresas de fora de São Paulo?
+Sim. Atendemos empresas em todo o Brasil. O suporte presencial está disponível nas regiões metropolitanas de São Paulo, Rio de Janeiro e Belo Horizonte. Para demais localidades, o atendimento é remoto e visitas técnicas são agendadas conforme necessidade e custo de deslocamento.
+
+16. Como funciona o backup gerenciado?
+O backup gerenciado realiza cópias diárias automáticas dos dados críticos, com retenção de 30 dias (plano Standard) ou 90 dias (plano Premium). Os dados são armazenados em data centers no Brasil com criptografia AES-256. A restauração pode ser solicitada via chamado e é processada em até 4 horas úteis.
+
+17. Quais são as responsabilidades do cliente?
+O cliente deve fornecer acesso adequado aos sistemas, nomear um ponto de contato técnico, manter pagamento em dia, fornecer documentação de infraestrutura quando solicitado, e autorizar acessos remotos quando necessário. O descumprimento pode impactar o SLA.
+
+18. Como solicito uma visita técnica presencial?
+Visitas técnicas são solicitadas via chamado no portal do cliente, selecionando a categoria "Visita Técnica". Para clientes Premium, visitas estão inclusas no contrato (mínimo de 48h de antecedência). Para clientes Standard, visitas são cobradas por hora técnica + deslocamento.
+
+19. Vocês emitem certificado de conformidade?
+Sim. Emitimos certificados de conformidade com a LGPD, ISO 27001 (quando aplicável à auditoria realizada), e relatórios de segurança para fins regulatórios. A emissão de certificados está inclusa no plano Premium e disponível como serviço adicional no plano Standard.
+
+20. Como recupero minha senha do portal do cliente?
+Acesse portal.techhelp.com.br, clique em "Esqueci minha senha", informe o e-mail cadastrado. Você receberá um link de redefinição válido por 1 hora. Se não receber o e-mail em 10 minutos, verifique a pasta de spam ou abra um chamado no helpdesk pelo telefone 0800-123-4567.

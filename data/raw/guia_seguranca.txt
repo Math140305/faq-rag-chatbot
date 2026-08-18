@@ -1,0 +1,31 @@
+TECHHELP SOLUTIONS — GUIA DE SEGURANÇA DA INFORMAÇÃO PARA CLIENTES
+
+1. INTRODUÇÃO
+Este guia apresenta as práticas de segurança da informação que a TechHelp Solutions recomenda e implementa para seus clientes, em conformidade com a LGPD e as diretrizes da ISO 27001.
+
+2. AUTENTICAÇÃO MULTIFATOR (MFA)
+A TechHelp Solutions exige autenticação multifator para todo acesso ao portal do cliente e sistemas críticos. O MFA pode ser configurado via aplicativo autenticador (Google Authenticator, Microsoft Authenticator) ou SMS. Recomendamos o uso de aplicativo autenticador por ser mais seguro que SMS. A configuração do MFA é feita na seção "Minhas Preferências" no portal do cliente.
+
+3. POLÍTICA DE SENHAS
+As senhas devem ter no mínimo 8 caracteres, incluindo: uma letra maiúscula, uma letra minúscula, um número e um caractere especial. Senhas não podem ser reutilizadas (o sistema bloqueia as últimas 5 senhas). A troca obrigatória ocorre a cada 90 dias. O sistema bloqueia a conta após 5 tentativas incorretas, exigindo desbloqueio via helpdesk.
+
+4. PHISHING E ENGENHARIA SOCIAL
+A TechHelp Solutions nunca solicita senhas por e-mail, telefone ou WhatsApp. Suspeitas de phishing devem ser reportadas imediatamente para seguranca@techhelp.com.br. Em caso de clique em link suspeito, o usuário deve: desconectar da rede, não desligar a máquina, e abrir um chamado P1 imediatamente. O time de segurança realiza análise forense e bloqueia o acesso comprometido.
+
+5. GESTÃO DE ACESSOS
+A criação, alteração e revogação de acessos segue o princípio do menor privilégio. Solicitações de acesso devem ser aprovadas pelo gestor direto do solicitante. Acessos de colaboradores demitidos devem ser revogados em até 2 horas após o comunicado. A TechHelp realiza revisão trimestral de acessos e envia relatório ao cliente.
+
+6. MONITORAMENTO DE SEGURANÇA
+O monitoramento 24/7 (plano Premium) utiliza SIEM (Security Information and Event Management) com detecção de anomalias em tempo real. Alertas críticos são escalados para o time de segurança em até 10 minutos. O cliente recebe relatório mensal de incidentes e eventos de segurança. Para clientes Standard, o monitoramento é durante horário comercial (8h às 20h).
+
+7. INCIDENTES DE SEGURANÇA
+Em caso de incidente confirmado (vazamento, invasão, ransomware), a TechHelp aciona o plano de resposta a incidentes: isolamento do ambiente afetado, análise forense, contenção, erradicação da ameaça, recuperação e lições aprendidas. O cliente é notificado em até 48 horas conforme a LGPD. O relatório pós-incidente é entregue em até 10 dias úteis.
+
+8. AUDITORIA DE SEGURANÇA
+Auditorias de segurança são realizadas trimestralmente para clientes Premium e anualmente para clientes Standard. A auditoria inclui: varredura de vulnerabilidades, revisão de configurações de firewall, análise de logs, teste de políticas de acesso, e verificação de conformidade com a LGPD. O relatório de auditoria é entregue em até 15 dias úteis após a execução.
+
+9. TREINAMENTO DE CONSCIENTIZAÇÃO
+A TechHelp oferece treinamentos de conscientização em segurança para equipes dos clientes. Os treinamentos cobrem: identificação de phishing, boas práticas de senhas, uso seguro de dispositivos móveis, manuseio de dados sensíveis, e procedimentos em caso de incidente. O treinamento tem duração de 2 horas e pode ser presencial ou online. Para clientes Premium, 2 treinamentos anuais estão inclusos.
+
+10. FIREWALL E PROTEÇÃO DE REDE
+A TechHelp configura e gerencia firewalls de próxima geração (NGFW) com inspeção profunda de pacotes, filtragem de conteúdo, e prevenção de intrusão (IPS). As regras de firewall são revisadas mensalmente. Solicitações de liberação de porta ou serviço devem ser feitas via chamado com aprovação do gestor. O tempo de implementação de regras é de 4 horas úteis (Premium) ou 8 horas úteis (Standard).

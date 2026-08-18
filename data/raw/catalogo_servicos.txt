@@ -1,0 +1,63 @@
+TECHHELP SOLUTIONS — CATÁLOGO DE SERVIÇOS E TABELA DE PREÇOS
+
+1. PLANOS DE SUPORTE
+
+1.1 PLANO STANDARD
+Preço mensal: R$ 1.500,00
+Público: pequenas empresas (até 50 usuários)
+Incluso: suporte helpdesk L1 e L2 (8h às 20h, seg a sex), monitoramento básico de infraestrutura, 10 chamados mensais inclusos, acesso ao portal do cliente, relatório mensal.
+Chamado adicional (além dos 10 inclusos): R$ 120,00 por chamado.
+Hora técnica adicional: R$ 150,00 por hora.
+
+1.2 PLANO PREMIUM
+Preço mensal: R$ 4.500,00
+Público: médias empresas (50 a 200 usuários)
+Incluso: suporte helpdesk L1, L2 e L3 (24/7), monitoramento avançado com alertas em tempo real, chamados ilimitados, consultoria mensal de segurança (4 horas), gerenciamento de backups, engenheiro dedicado, relatórios semanais.
+Hora técnica adicional: R$ 130,00 por hora (desconto Premium).
+
+1.3 PLANO ENTERPRISE
+Preço sob consulta
+Público: grandes empresas (acima de 200 usuários)
+Incluso: todos os recursos do Premium + gerente técnico dedicado (TAM), SLA customizado, auditoria de segurança trimestral, treinamentos ilimitados, suporte presencial prioritário, integração com ITSM do cliente (ServiceNow, Jira).
+Contato comercial: comercial@techhelp.com.br
+
+2. SERVIÇOS ADICIONAIS (COMPLEMENTARES)
+
+2.1 VISITA TÉCNICA PRESENCIAL
+Cliente Standard: R$ 180,00/hora + deslocamento (R$ 0,80/km fora da cidade-sede)
+Cliente Premium: inclusa (mínimo 48h de antecedência)
+Cliente Enterprise: inclusa com prioridade
+
+2.2 TREINAMENTO PERSONIZADO
+Presencial (até 20 participantes): R$ 2.500,00 por sessão (até 4 horas)
+Online (até 50 participantes): R$ 1.500,00 por sessão (até 3 horas)
+Cliente Premium: 2 treinamentos anuais inclusos
+
+2.3 AUDITORIA DE SEGURANÇA AVULSA
+Varredura de vulnerabilidades: R$ 3.000,00
+Teste de penetração (pentest): R$ 8.000,00 a R$ 15.000,00 (depende do escopo)
+Auditoria completa ISO 27001: R$ 20.000,00
+
+2.4 LICENCIAMENTO DE SOFTWARE
+A TechHelp é revenda autorizada de Microsoft, Google Workspace, Adobe, Veeam e Kaspersky. Os preços seguem a tabela do fabricante com desconto de 5% a 12% dependendo do volume. Solicitação de cotação via chamado no portal ou e-mail para licencas@techhelp.com.br.
+
+2.5 CONSULTORIA EM NUVEM
+Avaliação e migração para AWS/Azure: R$ 180,00/hora (projeto fechado após diagnóstico)
+Otimização de custos em nuvem: R$ 5.000,00 (análise única)
+Arquitetura de alta disponibilidade: sob consulta
+
+3. DESCONTOS E CONDIÇÕES
+- Contrato anual: 10% de desconto no valor total
+- Pagamento via PIX: 2% de desconto adicional
+- Pré-pagamento de 12 meses: 15% de desconto total
+- Organizações sem fins lucrativos: 20% de desconto em todos os serviços
+- O desconto não é cumulativo (escolhe-se o maior benefício aplicável)
+
+4. REAJUSTE DE PREÇOS
+Os valores podem ser reajustados anualmente pelo IGP-M ou IPCA, o que for maior. O reajuste é comunicado com 60 dias de antecedência. Clientes com contratos anuais pré-pagos não sofrem reajuste durante a vigência do contrato.
+
+5. FORMAS DE PAGAMENTO
+Boleto bancário (vencimento 5 dias após emissão)
+Cartão de crédito (Visa, Mastercard, Elo, Amex) — parcelamento em até 12x
+Transferência via PIX
+Para contratos anuais, o pagamento pode ser à vista ou parcelado mensalmente sem juros.
